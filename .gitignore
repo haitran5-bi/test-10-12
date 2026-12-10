@@ -1,0 +1,61 @@
+# =====================================================================
+# .gitignore – Team BI
+# Nguyên tắc: KHÔNG commit mật khẩu, dữ liệu thật, file sinh tự động.
+# Lỡ commit rồi: đổi mật khẩu ngay + báo Manager, rồi `git rm --cached <file>`.
+# =====================================================================
+
+# --- Mật khẩu, khóa, thông tin kết nối --------------------------------
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+credentials*.json
+service-account*.json
+secrets.*
+# dbt: profiles.yml chứa user/password kết nối DB
+profiles.yml
+
+# --- Dữ liệu (dữ liệu Tiki không được lên Git) -------------------------
+data/
+exports/
+output/
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.json.gz
+*.sqlite
+*.db
+*.hyper
+# Cần commit 1 file mẫu nhỏ, không chứa dữ liệu thật? Bỏ chặn từng file:
+# !sample/orders_sample.csv
+
+# --- Excel / Power BI: file tạm, cache ---------------------------------
+~$*
+*.tmp
+# Power BI Project (.pbip): cache và cấu hình cá nhân
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+
+# --- Python / Jupyter -------------------------------------------------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# --- dbt --------------------------------------------------------------
+target/
+dbt_packages/
+logs/
+
+# --- Editor / Hệ điều hành ---------------------------------------------
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
