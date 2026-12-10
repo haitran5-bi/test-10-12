@@ -1,0 +1,17 @@
+# CODEOWNERS – xác định ai phải review từng phần của repo.
+# Quy tắc: dòng nằm DƯỚI sẽ ghi đè dòng phía trên nếu cùng khớp một đường dẫn.
+# Tài liệu: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+#
+# Thành viên:
+#   Manager: @haitran5-bi
+#   BI:      @hungpham6-tiki @nhungnguyen11-bi @thophuongtiki
+
+# Mặc định: ai trong team review cũng được
+*                     @haitran5-bi @hungpham6-tiki @nhungnguyen11-bi @thophuongtiki
+
+# Phần quan trọng: Manager bắt buộc phải duyệt
+/kpi/                 @haitran5-bi
+/dashboards/exec/     @haitran5-bi
+
+# Cấu hình repo (CODEOWNERS, PR template, workflow): chỉ Manager sửa
+/.github/             @haitran5-bi
