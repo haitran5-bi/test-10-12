@@ -2,16 +2,17 @@
 # Quy tắc: dòng nằm DƯỚI sẽ ghi đè dòng phía trên nếu cùng khớp một đường dẫn.
 # Tài liệu: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
 #
-# Thành viên:
-#   Manager: @haitran5-bi
-#   BI:      @hungpham6-tiki @nhungnguyen11-bi @thophuongtiki
+# TODO (Manager): thay các username bên dưới bằng tài khoản thật của team.
+#   - Nếu repo thuộc Organization: có thể dùng team, ví dụ @tiki/team-bi
+#   - Nếu repo cá nhân: liệt kê từng người, ví dụ @bi-member-1 @bi-member-2 @bi-member-3
 
 # Mặc định: ai trong team review cũng được
-*                     @haitran5-bi @hungpham6-tiki @nhungnguyen11-bi @thophuongtiki
+*                     @haitran5-bi
+
 
 # Phần quan trọng: Manager bắt buộc phải duyệt
-/kpi/                 @haitran5-bi
-/dashboards/exec/     @haitran5-bi
+/kpi/                 *
+/dashboards/exec/     *
 
 # Cấu hình repo (CODEOWNERS, PR template, workflow): chỉ Manager sửa
-/.github/             @haitran5-bi
+/.github/             *
